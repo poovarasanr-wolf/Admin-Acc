@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "app": {
+    "version": "1.0.0",
+    "appearance": "dark",
+    "color_theme": "admin-acc",
+    "language": "en"
+  },
+  "credentials": {
+    "username": "",
+    "remember": false,
+    "profile": "default"
+  },
+  "network": {
+    "target_mode": "ip_range",
+    "subnet": "172.16.9.",
+    "start_ip": 2,
+    "end_ip": 71,
+    "hosts_file": "PCs.txt",
+    "only_online": false,
+    "scan_threads": 20,
+    "action_threads": 15
+  },
+  "vnc": {
+    "port": 5900,
+    "password": "",
+    "password_profile": "default",
+    "profiles": {},
+    "connect_timeout": 3.0,
+    "read_timeout": 15.0,
+    "frame_interval_ms": 350,
+    "quality": 65,
+    "grid_preset": "10x7"
+  },
+  "winrm": {
+    "port": 5985,
+    "timeout": 180,
+    "action_timeout": 20,
+    "compat_trusted_hosts": false,
+    "compat_skip_cert_checks": false
+  },
+  "monitoring": {
+    "refresh_seconds": 2,
+    "thumbnail_width": 320,
+    "thumbnail_height": 200,
+    "show_offline": true,
+    "slideshow_interval": 8
+  },
+  "features": {
+    "online_only_actions": true,
+    "deploy": {
+      "destination": "Users\\student\\Desktop",
+      "source": ""
+    },
+    "cleanup": {
+      "profile": "student",
+      "folders": {
+        "Desktop": false,
+        "Documents": false,
+        "Downloads": false,
+        "Pictures": false,
+        "Music": false,
+        "Videos": false
+      },
+      "root": false,
+      "user_temp": false,
+      "system_temp": false,
+      "recycle_bin": false,
+      "exclusions": ""
+    },
+    "blocker": {
+      "custom_rules": [],
+      "preset": "none"
+    },
+    "delete": {
+      "path": ""
+    },
+    "messaging": {
+      "text": "The session is ending soon. Please save your work.",
+      "title": "Administrator Notice"
+    },
+    "exam": {
+      "kiosk_url": "",
+      "kiosk_browser": "Chrome",
+      "executable": "",
+      "arguments": "",
+      "process_name": ""
+    },
+    "power": {
+      "shutdown_delay_seconds": 60,
+      "warning_message": "The session is ending soon. Please save your work."
+    }
+  },
+  "schedules": [
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false},
+    {"task": "Disabled", "hour": "06", "minute": "00", "ampm": "PM", "message": "", "enabled": false}
+  ],
+  "mac_cache": {}
+}
+

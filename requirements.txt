@@ -1,0 +1,6 @@
+customtkinter>=6.0
+Pillow>=10.0
+requests>=2.31
+pywin32>=306; platform_system == 'Windows'
+# The built-in RFB client needs no extra packages. An alternative VNC
+# backend can be installed from requirements-vnc.txt if desired.

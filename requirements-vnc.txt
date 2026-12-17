@@ -1,0 +1,2 @@
+# Optional alternate VNC backend. Not required for normal operation.
+vncdotool>=1.4

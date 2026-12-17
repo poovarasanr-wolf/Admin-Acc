@@ -1,0 +1,88 @@
+# ---------------------------------------------------------------------------
+# Python bytecode and caches
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+
+# ---------------------------------------------------------------------------
+# Build outputs and generated binaries
+# ---------------------------------------------------------------------------
+build/
+dist/
+Output/
+installer EXE/
+*.spec.bak
+*.exe
+*.msi
+*.dll
+*.pyd
+*.so
+*.o
+*.obj
+*.pkg
+*.localpyc
+
+# ---------------------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ---------------------------------------------------------------------------
+# Logs, runtime data and local machine state
+# ---------------------------------------------------------------------------
+Logs/
+*.log
+CrashLog_*.txt
+*_Audit_*.txt
+*_Inventory_*.csv
+Screenshots/
+# Local runtime config copy (contains machine-specific MAC cache data)
+Admin-Acc/
+
+# ---------------------------------------------------------------------------
+# Secrets and environment files
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.env
+.envrc
+config/secrets.json
+config/credentials.dat
+**/credentials.dat
+*.pfx
+*.p12
+*.key
+*.pem
+
+# ---------------------------------------------------------------------------
+# Editor, OS and temporary files
+# ---------------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
